@@ -1,0 +1,37 @@
+[
+    {
+        "name": "mohseen",
+        "course": "eee",
+        "cgpa": "7.18"
+    },
+    {
+        "name": "siri",
+        "course": "eee",
+        "cgpa": 7.18
+    },
+    {
+        "name": "mohseentaj",
+        "course": "EEE",
+        "cgpa": 7.18
+    },
+    {
+        "name": "marufa",
+        "course": "EEE",
+        "cgpa": 8.9
+    },
+    {
+        "name": "affu",
+        "course": "ECE",
+        "cgpa": 8.89
+    },
+    {
+        "name": "seema",
+        "course": "ECE",
+        "cgpa": 6.0
+    },
+    {
+        "name": "test student",
+        "course": "cse",
+        "cgpa": 8.5
+    }
+]
